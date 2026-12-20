@@ -1,4 +1,4 @@
-// `go run day03/part2/main.go <input file path>`
+// `go run ./day03/part2 <input file path>`
 
 package main
 

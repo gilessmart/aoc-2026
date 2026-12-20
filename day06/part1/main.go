@@ -1,3 +1,5 @@
+// `go run ./day06/part1 <input file path>`
+
 package main
 
 import (
